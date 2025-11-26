@@ -1,0 +1,5 @@
+{
+  "name": "NAD+ Checkout Flow",
+  "description": "A split-layout checkout application featuring progressive disclosure forms and a detailed product summary sidebar, optimized for medical/wellness products.",
+  "requestFramePermissions": []
+}
